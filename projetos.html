@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projetos | Alicerce & Luz</title>
+  <meta name="description" content="Projetos residenciais, comerciais e de interiores.">
+  <link rel="icon" href="static/logo-2.png">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="header">
+    <div class="container">
+      <a class="logo" href="index.html"><img src="static/logo-1.png" alt="Alicerce & Luz Arquitetura"></a>
+      <button class="hamburguer" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+      <nav aria-label="Principal">
+        <ul class="menu" id="menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="projetos.html" aria-current="page">Projetos</a></li>
+          <li><a class="destaque" href="contato.html">Vamos conversar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="section areia topo">
+      <div class="container">
+        <p class="tag">Portfólio</p>
+        <h1>Lugares com história</h1>
+        <p>Toque em um projeto para conhecer os detalhes.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filtros" role="group" aria-label="Filtrar projetos">
+          <button type="button" data-filtro="Todos" aria-pressed="true">Todos</button>
+          <button type="button" data-filtro="Residencial" aria-pressed="false">Residencial</button>
+          <button type="button" data-filtro="Comercial" aria-pressed="false">Comercial</button>
+          <button type="button" data-filtro="Interiores" aria-pressed="false">Interiores</button>
+        </div>
+        <div class="grid">
+          <article class="projeto" data-categoria="Interiores"><button type="button" data-descricao="Uma sala integrada para reunir a família, com tons neutros e muita luz natural."><img src="static/projeto1.jpg" alt="Sala de estar iluminada"><h3>Casa Aurora</h3><span>Interiores</span></button></article>
+          <article class="projeto" data-categoria="Interiores"><button type="button" data-descricao="Uma cozinha para cozinhar conversando, com marcenaria planejada e materiais naturais."><img src="static/projeto2.jpg" alt="Cozinha em tons neutros"><h3>Cozinha Ipê</h3><span>Interiores</span></button></article>
+          <article class="projeto" data-categoria="Residencial"><button type="button" data-descricao="Linhas contemporâneas e ventilação cruzada para dias mais frescos."><img src="static/projeto3.jpg" alt="Fachada de residência"><h3>Residência Serra</h3><span>Residencial</span></button></article>
+          <article class="projeto" data-categoria="Comercial"><button type="button" data-descricao="Um escritório com espaço para colaborar e para se concentrar."><img src="static/projeto4.jpg" alt="Escritório corporativo"><h3>Sede Horizonte</h3><span>Comercial</span></button></article>
+          <article class="projeto" data-categoria="Comercial"><button type="button" data-descricao="Um café aconchegante, daqueles que convidam a ficar mais um pouco."><img src="static/projeto5.jpg" alt="Interior de um café"><h3>Café Grão</h3><span>Comercial</span></button></article>
+          <article class="projeto" data-categoria="Residencial"><button type="button" data-descricao="Um jardim de convivência para os fins de tarde ao ar livre."><img src="static/projeto6.jpg" alt="Área externa com jardim"><h3>Jardim das Acácias</h3><span>Residencial</span></button></article>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="modal" aria-labelledby="modal-titulo">
+      <button type="button" class="fechar" aria-label="Fechar">✕</button>
+      <img src="static/projeto1.jpg" alt="">
+      <div><p class="tag"></p><h2 id="modal-titulo"></h2><p class="descricao"></p><a class="btn" href="contato.html">Quero algo assim</a></div>
+    </dialog>
+
+    <section class="section areia cta centro">
+      <div class="container">
+        <h2>Imaginou o seu aqui?</h2>
+        <p>Vamos dar forma a ele.</p>
+        <a class="btn" href="contato.html">Vamos conversar</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <img src="static/logo-3.png" alt="Alicerce & Luz Arquitetura">
+      <p>Espaços que acolhem, projetos que permanecem.</p>
+      <nav aria-label="Rodapé"><a href="index.html">Início</a><a href="sobre.html">Sobre</a><a href="projetos.html">Projetos</a><a href="contato.html">Contato</a></nav>
+      <p>contato@alicerceeluz.example · (00) 00000-0000</p>
+      <small>© <span data-ano></span> Projeto fictício para portfólio.</small>
+    </div>
+  </footer>
+  <a class="whats" href="https://wa.me/5500000000000" target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg></a>
+  <script src="static/script.js"></script>
+</body>
+</html>
